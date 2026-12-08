@@ -1,4 +1,4 @@
-/* Nightmare Reels Blocker — Instagram Reels + YouTube Shorts content script */
+/* Real Blocker — Instagram Reels + YouTube Shorts content script */
 (() => {
   "use strict";
 

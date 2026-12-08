@@ -19,7 +19,7 @@ for directory in ASSET_DIRS:
         assets.append((f"{directory}/{name}", mime, full))
 
 lines = [
-    "/* Generated file: art and sounds from the original Nightmare Reels Blocker APK.",
+    "/* Generated file: art and sounds from the original Android APK.",
     "   Stored as data URIs so Instagram's page CSP can load them.",
     "   Regenerate with: python tools/build-assets.py */",
     "window.NIGHTMARE_ASSETS = {",

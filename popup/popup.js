@@ -1,4 +1,4 @@
-/* Nightmare Reels Blocker — popup logic */
+/* Real Blocker — popup logic */
 (() => {
   "use strict";
 

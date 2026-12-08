@@ -1,5 +1,5 @@
 /*
- * Nightmare Reels Blocker — overlay renderer
+ * Real Blocker — overlay renderer
  * Shared by the Instagram content script and the preview page.
  *
  * The overlay lives inside a closed shadow root so Instagram's styles
@@ -290,7 +290,7 @@
     overlay.tabIndex = -1;
     overlay.setAttribute("role", "dialog");
     overlay.setAttribute("aria-modal", "true");
-    overlay.setAttribute("aria-label", opts.ariaLabel || "Nightmare Reels Blocker");
+    overlay.setAttribute("aria-label", opts.ariaLabel || "Real Blocker");
 
     const image = document.createElement("img");
     image.className = "image";
@@ -519,7 +519,7 @@
     const opts = options || {};
     return showScare(Object.assign({}, opts, {
       variant: "betrayal",
-      ariaLabel: "Nightmare Reels Blocker — fight back",
+      ariaLabel: "Real Blocker — fight back",
       message: BETRAYAL_MESSAGE,
       primaryLabel: typeof opts.primaryLabel === "string" ? opts.primaryLabel : "Fight back",
       secondaryLabel: typeof opts.secondaryLabel === "string" ? opts.secondaryLabel : "I surrender",

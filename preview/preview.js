@@ -1,4 +1,4 @@
-/* Nightmare Reels Blocker — preview page logic */
+/* Real Blocker — preview page logic */
 (() => {
   "use strict";
 

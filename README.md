@@ -1,9 +1,9 @@
-# Nightmare Reels Blocker — browser extension
+# Real Blocker — browser extension
 
-A Chrome/Edge (Manifest V3) version of the **Nightmare Reels Blocker** Android app.
-It covers both **Instagram Reels** and **YouTube Shorts**: opening either feed brings
-up a full-screen horror overlay with creepy art, a flickering message,
-heartbeat/scream/laugh audio, and a single **ESCAPE** button that sends you home.
+A Chrome/Edge (Manifest V3) horror extension for **Instagram Reels** and
+**YouTube Shorts**. Opening either feed brings up a full-screen horror overlay
+with creepy art, a flickering message, heartbeat/scream/laugh audio, and a single
+**ESCAPE** button that sends you home.
 
 If you disable protection, the comrade lecture starts **immediately**: flipping the
 toggle off on Instagram or YouTube shows the overlay right on that page, whatever
@@ -14,12 +14,14 @@ you were doing, backed by the **AURA** track from
 > Contains loud audio, jumpscares, flashing text, and profanity. Use it on yourself
 > or on a willing victim — not on people with heart conditions or photosensitivity.
 
+**Repository:** <https://github.com/gangwarabhijay7-code/real-blocker>
+
 ## Install (unpacked)
 
 1. Open `chrome://extensions/` (or `edge://extensions/`).
 2. Enable **Developer mode**.
 3. Click **Load unpacked**.
-4. Select this folder (`nightmare-reels-blocker-extension`).
+4. Select this folder (`real-blocker`).
 5. Open <https://www.instagram.com/reels/> or <https://www.youtube.com/shorts/>.
    The overlay should appear within a second.
 
@@ -99,8 +101,7 @@ a new tab.
 
 ## Credits
 
-- Horror art and heartbeat/scream/laugh sounds: from the original
-  **Nightmare Reels Blocker** APK.
+- Horror art and heartbeat/scream/laugh sounds: from the original Android APK.
 - Warning track: a 26-second excerpt of **MVSTAFA x ANIZYZ x Mqx — AURA (Dragon Ball
   AMV)**, from <https://youtu.be/_Xrt0b2ou0A>. All rights belong to the original
   artists. Included here for personal, non-commercial use at the user's request.

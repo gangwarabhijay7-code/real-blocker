@@ -1,4 +1,4 @@
-/* Nightmare Reels Blocker — service worker */
+/* Real Blocker — service worker */
 const DEFAULTS = { enabled: true, scareCount: 0 };
 
 function updateBadge() {
@@ -10,8 +10,8 @@ function updateBadge() {
       chrome.action.setBadgeText({ text: count > 0 ? String(count) : "" });
       chrome.action.setTitle({
         title: count > 0
-          ? `Nightmare Reels Blocker — ${count} jumpscare${count === 1 ? "" : "s"} triggered`
-          : "Nightmare Reels Blocker"
+          ? `Real Blocker — ${count} jumpscare${count === 1 ? "" : "s"} triggered`
+          : "Real Blocker"
       });
     });
   } catch (error) {
