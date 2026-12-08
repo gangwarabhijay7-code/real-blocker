@@ -1,0 +1,106 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 32px;
+  background-color: #050505;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(140, 0, 0, 0.35), transparent 55%),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.015) 0 1px, transparent 1px 3px);
+  color: #ece5dc;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.stage {
+  width: 100%;
+  max-width: 640px;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 18px;
+  color: #8a8a8a;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.36em;
+  text-indent: 0.36em;
+}
+
+h1 {
+  margin: 0;
+  color: #f1ece4;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", "Arial Black", sans-serif;
+  font-size: clamp(46px, 9vw, 82px);
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  line-height: 0.94;
+  text-transform: uppercase;
+}
+
+h1 span {
+  color: #d40000;
+  text-shadow: 0 0 26px rgba(212, 0, 0, 0.5);
+}
+
+.copy {
+  margin: 22px auto 0;
+  max-width: 440px;
+  color: #9a938b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.copy b {
+  color: #d8d1c8;
+  font-weight: 600;
+}
+
+.trigger {
+  margin-top: 28px;
+  padding: 15px 42px;
+  border: 2px solid #c40000;
+  border-radius: 2px;
+  background: #0c0c0c;
+  color: #f4efe6;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-indent: 0.24em;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 0 22px rgba(196, 0, 0, 0.35);
+  transition: background 120ms linear, transform 120ms linear;
+}
+
+.trigger:hover,
+.trigger:focus-visible {
+  background: #c40000;
+  transform: scale(1.03);
+  outline: none;
+}
+
+.note {
+  margin: 22px auto 0;
+  max-width: 440px;
+  color: #6c6660;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 10px;
+  line-height: 1.7;
+  letter-spacing: 0.05em;
+}

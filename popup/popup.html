@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nightmare Reels Blocker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body data-enabled="1">
+  <main class="card">
+    <header class="hero">
+      <p class="eyebrow">NIGHTMARE</p>
+      <h1>REELS <span>BLOCKER</span></h1>
+      <p class="sub">Reels &amp; Shorts won't survive in this browser.</p>
+    </header>
+
+    <section class="status">
+      <div>
+        <p class="label">Protection</p>
+        <p class="state" id="state" aria-live="polite">ACTIVE</p>
+      </div>
+      <button
+        type="button"
+        id="toggle"
+        class="switch"
+        role="switch"
+        aria-checked="true"
+        aria-label="Toggle Reels and Shorts protection"
+      >
+        <span class="knob"></span>
+      </button>
+    </section>
+
+    <section class="counter">
+      <div>
+        <p class="label">Jumpscares triggered</p>
+        <p class="count" id="count" aria-live="polite">0</p>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button type="button" id="preview" class="btn btn-primary">Preview scare</button>
+      <button type="button" id="reset" class="btn">Reset count</button>
+      <button type="button" id="preview-betrayal" class="btn btn-wide btn-lecture">Preview lecture</button>
+    </div>
+
+    <p class="foot">
+      Watching <b>instagram.com/reels</b><br>
+      and <b>youtube.com/shorts</b><br>
+      Turning it off plays the lecture.<br>
+      Runs locally. No network. No mercy.
+    </p>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
